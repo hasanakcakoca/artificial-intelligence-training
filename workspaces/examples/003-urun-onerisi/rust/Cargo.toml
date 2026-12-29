@@ -1,0 +1,10 @@
+[package]
+name = "recommender"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+ort = "=2.0.0-rc.15" # sürüm adayı: API değişebildiği için sabit
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

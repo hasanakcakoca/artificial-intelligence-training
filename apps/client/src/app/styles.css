@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+main { max-width: 44rem; margin: 0 auto; padding: 1rem; }
+nav, form, section { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+h2, textarea, table, ul, ol, pre, p { flex-basis: 100%; }
+button, input, select, textarea { font: inherit; padding: 0.4rem 0.6rem; }
+form > input { flex: 1; }
+nav button[aria-current] { font-weight: 700; text-decoration: underline; }
+.error { color: #c62828; }
+.answer { white-space: pre-wrap; }
+td:first-child { white-space: nowrap; }
+.number { text-align: right; padding: 0 0.75rem; }
+.bar { width: 100%; }
+.bar span { display: block; height: 0.8rem; background: #3b82f6; }

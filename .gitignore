@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+# Veri ve model çıktıları
+data/
+artifacts/
+*.pt
+*.joblib
+# Ayarlar
+.env
+# .NET
+bin/
+obj/
+# Rust
+target/
+# Örneklerde üretilen model dosyaları (train.py ile yeniden üretilir)
+workspaces/examples/*/model/
+
+# Başkasına ait görseller (yalnızca yerelde kalır)
+resources/**/source.png

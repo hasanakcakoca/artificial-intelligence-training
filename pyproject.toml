@@ -1,0 +1,75 @@
+[project]
+name = "yapay-zeka-egitimi"
+version = "0.1.0"
+description = "Yapay zeka eğitimi: lab'lar, gerçek hayat projeleri ve model servisi"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy",
+  "pandas",
+  "scikit-learn>=1.10",
+  "joblib",
+  "torch",
+  "torchvision",
+  "pillow",
+  "httpx",
+  "python-dotenv",
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "python-multipart",
+  "pypdf",
+  "onnx>=1.24.0",
+]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+  "projects/ortak/src/ortak",
+  "projects/metin-siniflandirma/src/metin_siniflandirma",
+  "projects/sayisal-tahmin/src/sayisal_tahmin",
+  "projects/goruntu-tanima/src/goruntu_tanima",
+  "projects/dokuman-sohbet/src/dokuman_sohbet",
+  "services/ml-api/src/ml_api",
+]
+
+[tool.hatch.build]
+dev-mode-dirs = [
+  "projects/ortak/src",
+  "projects/metin-siniflandirma/src",
+  "projects/sayisal-tahmin/src",
+  "projects/goruntu-tanima/src",
+  "projects/dokuman-sohbet/src",
+  "services/ml-api/src",
+]
+
+# Ekran kartı (CUDA) destekli PyTorch
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["projects", "services"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# FastAPI'nin File(...) varsayılanı bilinçli bir kullanım
+flake8-bugbear.extend-immutable-calls = ["fastapi.File"]
+isort.known-first-party = [
+  "ortak", "metin_siniflandirma", "sayisal_tahmin", "goruntu_tanima", "dokuman_sohbet", "ml_api",
+  "corpus", "model", "network",
+]
