@@ -1,0 +1,133 @@
+---
+title: AI Ajanı ve AI İş Akışı Farkı
+original_title: AI Agent vs AI Workflow
+type: post
+platform: linkedin
+shared_by:
+author:
+source_id: "7521191854588211202"
+source_url: https://www.linkedin.com/posts/ai-agents-and-ai-workflows-are-not-the-same-share-7521191854588211202-Nyt8/
+published_at: 2026-10
+accessed_at: 2026-12-29
+language: tr
+source_language: en
+tags: [agent, workflow, orchestration, automation]
+status: draft
+---
+
+# AI Ajanı ve AI İş Akışı
+
+## Kısa özet
+
+**İş akışında** adımları sen belirlersin, model yalnızca bazı adımların içinde çalışır. **Ajanda** bir sonraki adıma model karar verir. Fark şu soruda: **kontrol akışı kimde?**
+
+Görsel (yalnızca yerelde): [source.png](source.png)
+
+## Karşılaştırma
+
+| | İş akışı | Ajan |
+|---|----------|------|
+| Adımları kim seçer | Kod | Model |
+| Öngörülebilirlik | Yüksek | Düşük |
+| Maliyet ve süre | Tahmin edilebilir | Değişken |
+| Hata ayıklama | Kolay | Adım izleme gerekir |
+| Uygun iş | Adımları belli | Açık uçlu |
+
+```mermaid
+flowchart LR
+  subgraph W[İş akışı]
+    a[Girdi] --> b[Sınıflandır] --> c[Kontrol et] --> d[Cevapla]
+  end
+  subgraph G[Ajan]
+    h[Hedef] --> m{Model karar verir}
+    m --> t[Araç] --> m
+    m --> s[Bitti]
+  end
+```
+
+## Aynı iş, iki yol
+
+Senaryo: iade talebi. Aşağıdaki `llm` sahte bir fonksiyondur; kod model olmadan çalışır.
+
+```python
+ORDERS = {"A-1042": {"gun": 10}, "A-2000": {"gun": 45}}
+
+
+def llm(prompt):  # gerçek uygulamada model çağrısı
+    metin = prompt.replace("İ", "i").lower()      # "İ".lower() tek başına "i" vermez
+    return "iade" if "iade" in metin else "diger"
+
+
+def is_akisi(mesaj, siparis_no):
+    if llm(f"Sınıflandır: {mesaj}") != "iade":      # 1. adım: model
+        return "İnsana yönlendirildi"
+    order = ORDERS.get(siparis_no)                   # 2. adım: kod
+    if order is None:
+        return "Sipariş bulunamadı"
+    return "İade açıldı" if order["gun"] <= 14 else "Süre dolmuş"   # 3. adım: kural
+
+
+print(is_akisi("İade etmek istiyorum", "A-1042"))
+print(is_akisi("İade etmek istiyorum", "A-2000"))
+```
+
+Ajan yolunda sıra yazılmaz; hedef ve araçlar verilir:
+
+```python
+while adim < EN_FAZLA_ADIM:                 # sözde kod
+    cevap = model(mesajlar, araclar)        # hangi araç? model seçer
+    if not cevap.tool_calls:
+        break
+    mesajlar += calistir(cevap.tool_calls)
+    adim += 1
+```
+
+## Sık kullanılan akış kalıpları
+
+| Kalıp | Ne yapar | Örnek |
+|-------|----------|-------|
+| Prompt chaining | Adım çıktısını sonrakine verir | Taslak yaz, sonra çevir |
+| Routing | Girdiye göre yol seçer | İade mi, teknik destek mi |
+| Parallelization | İşleri aynı anda yürütür | Stok ve ödeme kontrolü |
+| Orchestrator-workers | Bir model işi bölüp dağıtır | Çok kaynaklı araştırma |
+| Evaluator-optimizer | Biri üretir, biri denetler | Cevabı politikaya göre düzeltme |
+
+## Birlikte kullanım
+
+Kesin kurallar akışta, belirsiz kısım ajanda kalsın: akış kimliği doğrular → ajan sorunu araştırır → akış tutar sınırını kontrol eder → insan onaylar.
+
+**Seçim:** Adımları kâğıda çizebiliyorsan iş akışı kur. Ajanı, çizemediğin ve sonucunu ölçebildiğin işe ayır.
+
+## Best practice
+
+| Yap | Yapma |
+|-----|-------|
+| Adımlar belliyse iş akışı kur | Sabit sırayı modele bırakmak |
+| Belirsiz kısmı ajana, kuralı koda ver | Tutar sınırını modele hesaplatmak |
+| Ajan döngüsüne üst sınır koy | Sınırsız döngü |
+
+**Kontrol listesi**
+
+- [ ] Her adımın hata durumu tanımlı
+- [ ] Tekrar çalışan adım zarar vermiyor
+- [ ] Akış ve ajan aynı testlerle karşılaştırıldı
+
+## Görseldeki sadeleştirmeler
+
+- **İş akışı "deterministic" sayılmaz** (içinde model adımı varsa). Sıra sabittir, model çıktısı değişebilir.
+- **İş akışı düz bir çizgi olmak zorunda değil**; dallanabilir ve döngü içerebilir.
+- **AutoGen arşivlendi**; yeni işte devamı olan [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) kullanılır.
+- **Araç adı türü belirlemez.** LangGraph ile iş akışı da ajan da kurulabilir.
+
+## Kendini dene
+
+1. Günlük satış raporu için hangisi? Neden?
+2. Yukarıdaki `is_akisi` fonksiyonuna insan onayı adımı ekle.
+
+## Kaynaklar
+
+Akış kalıplarının adları Anthropic yazısındaki sınıflandırmadır; diğer açıklamalar genel bilgiye dayanır (`status: draft`).
+
+- [Orijinal paylaşım](https://www.linkedin.com/posts/ai-agents-and-ai-workflows-are-not-the-same-share-7521191854588211202-Nyt8/)
+- [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)
+- İlgili kayıtlar: [Ajan Yığını](../2026-12-modern-ai-agent-stack/README.md), [Araç haritası](../2026-12-modern-ai-ecosystem-tools/README.md)

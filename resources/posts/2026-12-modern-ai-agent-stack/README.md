@@ -195,6 +195,20 @@ Sınır (30 gün) bu örnek için uydurulmuştur.
 **Sık hata:** Birkaç denemeye bakıp "çalışıyor" demek.
 **Derinleş:** [Metrikler](../../../docs/01-temeller/05-metrikler.md)
 
+## Best practice
+
+| Yap | Yapma |
+|-----|-------|
+| Parçaları ihtiyaç çıktıkça ekle | 12 parçanın hepsiyle başlamak |
+| Kesin kuralı hook veya kodla zorla | Kuralı yalnız prompt'a yazmak |
+| Riskli araca onay koy | Ajana geniş yetki vermek |
+
+**Kontrol listesi**
+
+- [ ] Adım, süre ve maliyet sınırı var
+- [ ] Hafızadaki veriyi silme yolu var
+- [ ] İlk sürümden önce eval listesi hazır
+
 ## Eksikler ve yorumum
 
 - Görselde güvenlik yok: yetki sınırı, insan onayı ve [prompt injection](https://genai.owasp.org/llm-top-10/) riski ayrıca düşünülmeli.

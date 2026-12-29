@@ -35,6 +35,16 @@ Kavramlar birbirine nasıl bağlanıyor?
 **Ne zaman kullanılır:**
 **Sık hata:**
 
+## Best practice
+
+| Yap | Yapma |
+|-----|-------|
+|  |  |
+
+**Kontrol listesi**
+
+- [ ] 
+
 ## Eksikler ve yorumum
 
 ## Kaynaklar
