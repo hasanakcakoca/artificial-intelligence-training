@@ -9,6 +9,7 @@ source_id: "7520779049930010624"
 source_url: https://www.linkedin.com/posts/firdevs-balaban_docker-kubernetes-devsecops-share-7520779049930010624-NCMg/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [devops, docker, kubernetes, container]
@@ -155,6 +156,18 @@ Bu komutlar çalışan bir küme ister (örneğin Docker Desktop'taki Kubernetes
 
 1. Bir Pod'u sildiğinde neden yenisi açılır?
 2. Service olmadan Pod'lara IP ile bağlanmak neden sorunlu?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| Docker | 2013 | W | ✅ güncel |  |
+| Kubernetes | 2014 | R | ✅ güncel | İlk commit yılı |
+| `nginx:1.27` etiketi (örnek manifest) | 2024 | G | ⚠️ eski veya değişti | Güncel kararlı etiketi Docker Hub'dan seç |
+
+**Bugün için best practice:** Sabit ve güncel imaj etiketi kullan; Kubernetes'i ihtiyaç çıkınca kur.
 
 ## Kaynaklar
 

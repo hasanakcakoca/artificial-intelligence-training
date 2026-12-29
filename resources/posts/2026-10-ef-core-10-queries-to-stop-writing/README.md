@@ -9,6 +9,7 @@ source_id: "7513883259953524736"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7513883259953524736/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, csharp, efcore, database, performance]
@@ -114,6 +115,18 @@ SQLite ile çalıştırıldı (1-2 numaralı maddeler denenmedi):
 
 1. Örnekte `IgnoreQueryFilters(["Tenant"])` kaç satır döndürür?
 2. `ExecuteUpdate` sonrası bellekteki nesneyi nasıl tazelersin?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| EF Core 10 | 2025 | R | ✅ güncel | Desteklenir. En yeni sürüm EF Core 11 (Kasım 2026) |
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| Görseldeki N+1 örneği | - | T | ❌ hatalı | Lazy loading kapalıysa N+1 değil, null hatası olur (denendi) |
+
+**Bugün için best practice:** Örnek EF Core 11 ile de çalıştırıldı, sonuçlar aynı. Yedi alışkanlık EF Core 11'de de geçerli kabul edilebilir; yeni projede 11'in yeniliklerine de bak.
 
 ## Kaynaklar
 

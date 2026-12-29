@@ -9,6 +9,7 @@ source_id: "7522191954714009600"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7522191954714009600/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [agent, dotnet, react, rag, mcp, azure, roadmap]
@@ -109,6 +110,22 @@ Tutar sınırı uydurulmuştur. Gerçek sistemde doğrulama, ödeme servisinden 
 - Sıra mantıklı; yine de **güvenlik ve eval ikinci bölüme bırakılmamalı**, ilk araçla birlikte başlamalı.
 - AKS son adım ve çoğu küçük uygulama için gerekmez ([Docker ve Kubernetes](../2026-10-docker-vs-kubernetes/README.md)).
 - Depoda en mantıklı sonraki adım: **tool calling yapan tek bir ajan** (Ollama ile).
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| Azure AI Foundry | 2024 | R | ⚠️ eski veya değişti | Yeni adı Microsoft Foundry (ad R, yıl G) |
+| AG-UI | 2025 | D | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| pgvector | 2021 | D | ✅ güncel |  |
+| Ollama | 2023 | D | ✅ güncel |  |
+| JEV (Judge, Execute, Verify) | - | G | ❔ doğrulanamadı | Yerleşik bir standart olarak bulunamadı |
+
+**Bugün için best practice:** Yeni üretim projesinde .NET 10 LTS güvenli seçim; en yeni özellik gerekiyorsa .NET 11. Portalda ve belgede 'Microsoft Foundry' adını ara.
 
 ## Kaynaklar
 

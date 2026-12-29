@@ -9,6 +9,7 @@ source_id: "7512097824579289088"
 source_url: https://www.linkedin.com/posts/ai-ml-llm-rag-genai-dl-agentic-share-7512097824579289088-Ue9e/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [ai, ml, deep-learning, gen-ai, llm, rag, agentic-ai, glossary]
@@ -102,6 +103,21 @@ flowchart TB
 1. Satranç oynayan kural tabanlı program ML midir?
 2. "Fatura fotoğrafındaki tutarı oku" hangi satıra girer?
 3. RAG kullanan her sistem ajan mıdır?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| Transformer | 2017 | M | ✅ güncel |  |
+| Diffusion modelleri (DDPM) | 2020 | M | ✅ güncel |  |
+| RAG | 2020 | M | ✅ güncel |  |
+| Örnek model adları (GPT-4/5, Claude 3, Gemini 1.5, Llama 3) | 2023-2025 | G | ⚠️ eski veya değişti | Sağlayıcının güncel model listesine bak |
+| DALL-E | 2021 | G | ⚠️ eski veya değişti | OpenAI görsel üretimde GPT Image modellerine geçti |
+| AutoGPT | 2023 | D | ✅ güncel | Depo aktif; 2023'teki otonom döngü yaklaşımı yerine sınırlı ajan tercih edilir (G) |
+
+**Bugün için best practice:** Model adı yerine kavramı öğren; model seçimini güncel listeden yap.
 
 ## Kaynaklar
 

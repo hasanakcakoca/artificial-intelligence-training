@@ -9,6 +9,7 @@ source_id: "7537992243668983808"
 source_url: https://www.linkedin.com/posts/the-modern-ai-agent-stack-you-must-know-in-share-7537992243668983808-Tt1m/
 published_at: 2026-12
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [agent, rag, mcp, eval]
@@ -220,6 +221,20 @@ Sınır (30 gün) bu örnek için uydurulmuştur.
 1. RAG ile Memory arasındaki fark nedir?
 2. "Ödeme her zaman onaylansın" kuralı neden prompt yerine hook olmalı?
 3. Destek ajanı için bir eval satırı daha yaz.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| RAG | 2020 | M | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| Agent Skills | 2025 | R | ✅ güncel | Aralık 2025'te açık standart oldu |
+| ReAct | 2022 | M | ⚠️ eski veya değişti | Fikir geçerli; elle prompt yerine modelin tool calling özelliğini kullan (G) |
+| OWASP LLM Top 10 | 2026 | R | ✅ güncel | 2026 listesi yayımda; 2025 ve öncesiyle yetinme |
+
+**Bugün için best practice:** Yeni projede elle ReAct prompt'u yerine yerel tool calling, sınır ve onay kuralları kodda.
 
 ## Kaynaklar
 

@@ -9,6 +9,7 @@ source_id: "7472838138453745664"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7472838138453745664/
 published_at: 2026-06
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [career, architecture, roadmap, dotnet, ai]
@@ -92,6 +93,17 @@ Belge güncelliğinden sorumlu biri gerekiyor. Yanlış parça getirme riski var
 - **Yol tek değil.** Teknik liderlik yapmadan uzman (staff veya principal) kulvarında ilerlemek de mümkün.
 - **CQRS, MediatR ve mikroservis hedef değil, seçenektir.** İhtiyaç yoksa karmaşıklık ekler. MediatR'ın yeni sürümleri ticari lisanslıdır; kullanmadan önce lisansa bak.
 - **AI mimarlığı diğerlerinin yerine geçmez;** sistem tasarımı, güvenlik ve maliyet bilgisi üzerine eklenir.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| MediatR | 2014 | D | ⚠️ eski veya değişti | Lisans anahtarı isteyen ticari modele geçti; düz handler sınıfı yeterli olabilir |
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+
+**Bugün için best practice:** MediatR eklemeden önce lisansı ve gerçekten gerekip gerekmediğini değerlendir.
 
 ## Kaynaklar
 

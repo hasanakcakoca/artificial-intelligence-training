@@ -25,6 +25,8 @@ Başkalarının paylaştığı içeriklerin Türkçe, eğitim amaçlı özetleri
 | 2026-06 | [Geliştiriciden AI Mimarına](posts/2026-06-developer-to-ai-architect/README.md) | draft |
 | 2026-06 | [Eski Yol, Yeni Yol ve Veri Köprüsü](posts/2026-06-dotnet-to-ai-engineer-data-bridge/README.md) | draft |
 
+Eski, hatalı ve güncel bilgiler için: [Güncellik raporu](GUNCELLIK.md).
+
 ## Kurallar
 
 - Klasör adı: `yyyy-mm-kisa-slug` (küçük harf, tire, Türkçe karakter yok).
@@ -34,3 +36,4 @@ Başkalarının paylaştığı içeriklerin Türkçe, eğitim amaçlı özetleri
 - Görseller `source.png` adıyla saklanır ve depoya eklenmez.
 - `status: verified` ancak tanımlar resmi kaynaklardan kontrol edildikten sonra.
 - Yeni tür klasörünü (`articles/`, `papers/`, `videos/`) ilk içerik gelince aç.
+- Her kayıtta **Güncellik** bölümü ve `checked_at` alanı olsun; eski bilgiyi silme, işaretle.

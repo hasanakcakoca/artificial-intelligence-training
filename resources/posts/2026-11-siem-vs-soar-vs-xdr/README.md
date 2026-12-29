@@ -9,6 +9,7 @@ source_id: "7524100323431608320"
 source_url: https://www.linkedin.com/posts/cybersecurity-siem-soar-share-7524100323431608320-hsxz/
 published_at: 2026-11
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [security, siem, soar, xdr, incident-response]
@@ -126,6 +127,19 @@ SOAR playbook'u sabit adımlı bir akıştır. Bir ajan eklenirse uyarıyı öze
 1. Yukarıdaki kurala 10 dakikalık zaman penceresi ekle.
 2. "Bir yıl önce bu IP bize bağlandı mı?" sorusu hangi aracın işi?
 3. Hangi müdahaleler onaysız yapılabilir, hangileri yapılmamalı?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| SIEM | 2005 | W | ✅ güncel | Terim yılı |
+| SOAR | bilinmiyor | G | ❔ doğrulanamadı | Terimin yılı için kaynak doğrulanamadı |
+| XDR | 2018 | W | ✅ güncel | Terim yılı |
+| OWASP LLM Top 10 | 2026 | R | ✅ güncel | 2026 listesi yayımda; 2025 ve öncesiyle yetinme |
+
+**Bugün için best practice:** Ürünler birleşiyor; kategori adına değil ihtiyaç duyduğun yeteneğe göre seç (G).
 
 ## Kaynaklar
 

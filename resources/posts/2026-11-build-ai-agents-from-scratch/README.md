@@ -9,6 +9,7 @@ source_id: "7524852625066860544"
 source_url: https://www.linkedin.com/posts/thats-exactly-how-you-build-ai-agents-in-share-7524852625066860544-X4Jw/
 published_at: 2026-11
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [agent, structured-output, tools, memory, eval]
@@ -128,6 +129,24 @@ Gerçek modele geçerken yalnızca `sahte_model` değişir. Bu depoda modeller [
 
 1. `TESTLER` listesine tam 14. gün için bir durum ekle.
 2. `en_fazla_adim=1` yaparsan ne olur, neden?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| Chain-of-Thought | 2022 | M | ⚠️ eski veya değişti | Akıl yürütme modellerinde elle kurmak çoğu zaman gereksiz (G) |
+| ReAct | 2022 | M | ⚠️ eski veya değişti | Fikir geçerli; elle prompt yerine modelin tool calling özelliğini kullan (G) |
+| Prefix ve prompt tuning | 2021 | M | ✅ güncel | Eğitim yöntemidir; kapalı API'lerde uygulayamazsın |
+| Görselde prompt tuning 'prompt yazma' gibi sunulmuş | 2021 | M | ❌ hatalı | Eğitim yöntemidir |
+| Görselde FastAPI arayüz aracı gibi sunulmuş | - | G | ❌ hatalı | FastAPI arka uç kütüphanesidir |
+| OpenAI Agents SDK | 2025 | D | ✅ güncel |  |
+| CrewAI | 2023 | D | ✅ güncel |  |
+| LangGraph | 2023 | D | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+
+**Bugün için best practice:** Sistem talimatı, şemalı çıktı, yerel tool calling ve eval ile başla.
 
 ## Kaynaklar
 

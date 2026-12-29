@@ -9,6 +9,7 @@ source_id: "7524852337618653184"
 source_url: https://www.linkedin.com/posts/you-dont-pick-mcp-or-an-api-you-put-mcp-share-7524852337618653184-3Q5J/
 published_at: 2026-11
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [mcp, api, agent, tools, security]
@@ -119,6 +120,18 @@ Tek bir uygulaman ve birkaç sabit fonksiyonun varsa, modele doğrudan araç tan
 
 1. Web uygulaman için MCP gerekir mi?
 2. `iade_baslat` aracına hangi etiketleri verirsin, başka hangi önlemi alırsın?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| MCP referans sunucuları (Slack, Postgres, Drive) | 2024 | R | ⚠️ eski veya değişti | Arşivlendi; bakımı yapılan sunucu kullan |
+| MCP Python SDK 1.x (`FastMCP`) | 2024 | R | ⚠️ eski veya değişti | SDK 2.x'te `MCPServer` |
+
+**Bugün için best practice:** Yeni sunucuyu SDK 2.x ile yaz; uzak sunucuda Streamable HTTP kullan.
 
 ## Kaynaklar
 

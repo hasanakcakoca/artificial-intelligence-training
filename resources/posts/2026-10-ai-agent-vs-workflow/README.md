@@ -9,6 +9,7 @@ source_id: "7521191854588211202"
 source_url: https://www.linkedin.com/posts/ai-agents-and-ai-workflows-are-not-the-same-share-7521191854588211202-Nyt8/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [agent, workflow, orchestration, automation]
@@ -123,6 +124,22 @@ Kesin kurallar akışta, belirsiz kısım ajanda kalsın: akış kimliği doğru
 
 1. Günlük satış raporu için hangisi? Neden?
 2. Yukarıdaki `is_akisi` fonksiyonuna insan onayı adımı ekle.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| ReAct | 2022 | M | ⚠️ eski veya değişti | Fikir geçerli; elle prompt yerine modelin tool calling özelliğini kullan (G) |
+| AutoGen | 2023 | D | ⚠️ eski veya değişti | Arşivlendi. Yerine Microsoft Agent Framework |
+| Microsoft Agent Framework | 2025 | D | ✅ güncel |  |
+| LangChain | 2022 | D | ✅ güncel | Eski 'Chains' kullanımı yerine ajan veya LangGraph (G) |
+| LangGraph | 2023 | D | ✅ güncel |  |
+| CrewAI | 2023 | D | ✅ güncel |  |
+| Apache Airflow | 2015 | D | ✅ güncel |  |
+
+**Bugün için best practice:** AutoGen yerine Agent Framework veya LangGraph; adımlar belliyse düz kod veya iş akışı.
 
 ## Kaynaklar
 

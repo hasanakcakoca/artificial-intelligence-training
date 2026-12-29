@@ -9,6 +9,7 @@ source_id: "7468156477149458432"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7468156477149458432/
 published_at: 2026-06
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, roadmap, architecture, rag, agent, mlops, best-practices]
@@ -104,3 +105,20 @@ Görselde oklar hepsini merkeze bağlar; yukarıdaki öncelik sırası benim yor
 Örnekler 2026-12-29'da çalıştırıldı. Açıklamalar genel bilgiye dayanır, resmi belgelerle tek tek karşılaştırılmadı (`status: draft`).
 
 [Orijinal paylaşım](https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7468156477149458432/)
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| MediatR | 2014 | D | ⚠️ eski veya değişti | Lisans anahtarı isteyen ticari modele geçti; düz handler sınıfı yeterli olabilir |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| A2A | 2025 | R | ✅ güncel |  |
+| OWASP LLM Top 10 | 2026 | R | ✅ güncel | 2026 listesi yayımda; 2025 ve öncesiyle yetinme |
+| Azure AI Foundry | 2024 | R | ⚠️ eski veya değişti | Yeni adı Microsoft Foundry (ad R, yıl G) |
+| RAG | 2020 | M | ✅ güncel |  |
+
+**Bugün için best practice:** MediatR isteğe bağlı; güvenlikte OWASP'ın 2026 listesine bak; .NET 10 LTS veya 11.
+

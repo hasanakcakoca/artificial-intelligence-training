@@ -9,6 +9,7 @@ source_id: "7470458021278806017"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7470458021278806017/
 published_at: 2026-06
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, data-engineering, rag, chunking, roadmap]
@@ -113,6 +114,18 @@ uv run python examples/clean_and_chunk.py
 
 1. `boy` ve `ortusme` değerlerini değiştir; hangi ayarda kural bölünmüyor?
 2. `temizle` fonksiyonunu depodaki `read` sonrasına eklemeyi dene.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| RAG | 2020 | M | ✅ güncel |  |
+| Chroma | 2022 | D | ✅ güncel |  |
+| OWASP LLM Top 10 | 2026 | R | ✅ güncel | 2026 listesi yayımda; 2025 ve öncesiyle yetinme |
+
+**Bugün için best practice:** Belge hattında sürüm, yetki ve kişisel veri kuralı baştan olsun.
 
 ## Kaynaklar
 

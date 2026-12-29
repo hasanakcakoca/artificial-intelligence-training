@@ -9,6 +9,7 @@ source_id: "7531633750913519616"
 source_url: https://www.linkedin.com/posts/from-ai-ml-to-agentic-ai-each-ring-share-7531633750913519616-AgbA/
 published_at: 2026-11
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [ai, ml, deep-learning, gen-ai, agent, agentic-ai]
@@ -133,6 +134,21 @@ flowchart LR
 1. İade olasılığı tahmini hangi halkaya girer, neden LLM gerekmez?
 2. Short-term ve long-term memory farkı nedir?
 3. Rollback gerektiren bir adım örneği ver.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| Transformer | 2017 | M | ✅ güncel |  |
+| Diffusion modelleri (DDPM) | 2020 | M | ✅ güncel |  |
+| RAG | 2020 | M | ✅ güncel |  |
+| LoRA (fine-tuning) | 2021 | M | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| A2A | 2025 | R | ✅ güncel |  |
+
+**Bugün için best practice:** Halkaların eskisi geçersiz olmadı; ML ve kural tabanlı çözümler uygun işte hâlâ doğru tercih.
 
 ## Kaynaklar
 

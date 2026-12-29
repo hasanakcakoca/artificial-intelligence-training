@@ -9,6 +9,7 @@ source_id: "7461586468692652033"
 source_url: https://www.linkedin.com/posts/rag-aicheatsheet-aicommunity-share-7461586468692652033-oNtp/
 published_at: 2026-05
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [rag, graph-rag, agentic-rag, knowledge-graph, agent]
@@ -94,6 +95,20 @@ uv run python examples/three_rags.py
 
 1. `search(QUESTION, 3)` yerine `6` yaz; klasik arama siparişleri buluyor mu?
 2. `GRAPH` listesinden bir kenarı sil; graf cevabı nasıl değişiyor, bunu nasıl fark edersin?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| RAG | 2020 | M | ✅ güncel |  |
+| GraphRAG | 2024 | M | ✅ güncel |  |
+| LazyGraphRAG | 2024 | R | ✅ güncel | %0,1 rakamı indeksleme maliyetidir |
+| Görseldeki '%0,1 getirme maliyeti, 2025' iddiası | 2024 | R | ❌ hatalı | %0,1 indeksleme maliyeti; yazı Kasım 2024 |
+| Görseldeki 'kullanımların %70'i' iddiası | - | G | ❔ doğrulanamadı | Kaynak gösterilmemiş |
+
+**Bugün için best practice:** Klasik RAG ile ölç; graf veya ajanı yalnız ölçülen eksik için ekle.
 
 ## Kaynaklar
 

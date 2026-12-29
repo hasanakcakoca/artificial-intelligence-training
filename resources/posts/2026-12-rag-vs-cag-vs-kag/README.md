@@ -9,6 +9,7 @@ source_id: "7533958979958419456"
 source_url: https://www.linkedin.com/posts/your-llm-doesnt-know-your-data-here-are-share-7533958979958419456-jXZ_/
 published_at: 2026-12
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [rag, cag, kag, knowledge-graph, prompt-caching]
@@ -121,6 +122,19 @@ A-1042 --teslim tarihi--> 10 gün önce
 1. 20 sayfalık, yılda bir değişen bir el kitabı için hangisi? Neden?
 2. Her gün yüzlerce yeni destek kaydı ekleniyorsa?
 3. "Bu tedarikçinin geciktirdiği parçaları kullanan ürünler hangileri?" sorusu neden RAG'ı zorlar?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| RAG | 2020 | M | ✅ güncel |  |
+| CAG | 2024 | M | ✅ güncel |  |
+| KAG | 2024 | M | ✅ güncel |  |
+| GraphRAG | 2024 | M | ✅ güncel |  |
+
+**Bugün için best practice:** Önce RAG tabanı kur; küçük ve sabit veride sağlayıcının prompt caching özelliğini dene.
 
 ## Kaynaklar
 

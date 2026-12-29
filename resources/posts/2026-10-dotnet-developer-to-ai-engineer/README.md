@@ -9,6 +9,7 @@ source_id: "7518179034716016640"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7518179034716016640/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, csharp, python, ml, rag, agent, roadmap, career]
@@ -89,6 +90,18 @@ Kendi durumuna göre işaretle.
 - **A2A çoklu ajan ile aynı şey değildir.** A2A ajanların haberleşme protokolüdür; tek uygulama içindeki çoklu ajan için gerekmez.
 - **ML.NET zorunlu değildir;** modeli Python'da eğitip C#'ta çalıştırmak da geçerli bir yoldur.
 - Unvanlar ve "geleceğe dayanıklı kariyer" bir vaattir; iş piyasasını bu görsel kanıtlamaz.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| A2A | 2025 | R | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+
+**Bugün için best practice:** .NET 10 LTS veya .NET 11; A2A yalnız ayrı servis ajanlarında.
 
 ## Kaynaklar
 

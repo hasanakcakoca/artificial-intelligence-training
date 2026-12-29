@@ -9,6 +9,7 @@ source_id: "7478385209848045568"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7478385209848045568/
 published_at: 2026-07
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [search, embedding, semantic-search, hybrid-search, dotnet]
@@ -99,6 +100,18 @@ Anlamsal taraf için vektörleri `pgvector` gibi bir depoda veya Azure AI Search
 
 1. Ürün açıklamasına "yazılım geliştiriciler için" ekle; sıra değişiyor mu?
 2. `anahtar` fonksiyonundan "için" kelimesini ayıkla.
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 9 | 2024 | R | ⚠️ eski veya değişti | Desteği 10 Kasım 2026'da bitti. .NET 10 LTS veya .NET 11 kullan |
+| Görseldeki 'hybrid' kodu | - | K | ❌ hatalı | İki yoldan birini seçiyor; hibrit ikisini birleştirir |
+| pgvector | 2021 | D | ✅ güncel |  |
+
+**Bugün için best practice:** Kurs başlığındaki .NET 9 yerine .NET 10 veya 11; anahtar kelime ve vektörü birlikte çalıştırıp birleştir.
 
 ## Kaynaklar
 

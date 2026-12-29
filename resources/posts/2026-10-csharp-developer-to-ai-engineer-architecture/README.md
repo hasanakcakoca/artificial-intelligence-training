@@ -9,6 +9,7 @@ source_id: "7519286728717889536"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:40717-7519286728717889536/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, csharp, architecture, agent, mcp, a2a, rag]
@@ -116,6 +117,20 @@ Sipariş numarası A-1042 olan ürün kargoda ve yarın teslim edilecek.
 
 1. `IadeAc` adında ikinci bir araç ekle. Onay adımını nereye koyarsın?
 2. Başka bir sipariş numarası sor; model ne cevap veriyor?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| Microsoft Agent Framework | 2025 | D | ✅ güncel |  |
+| A2A | 2025 | R | ✅ güncel |  |
+| MCP | 2024 | R | ✅ güncel | Güncel şema sürümü 2026-07-28 |
+| pgvector | 2021 | D | ✅ güncel |  |
+
+**Bugün için best practice:** `IChatClient` soyutlaması güncel yaklaşım; çok ajan gerekirse Agent Framework.
 
 ## Kaynaklar
 

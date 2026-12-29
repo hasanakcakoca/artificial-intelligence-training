@@ -9,6 +9,7 @@ source_id:
 source_url:
 published_at:       # YYYY-MM-DD veya YYYY-MM
 accessed_at:        # YYYY-MM-DD
+checked_at:         # güncellik kontrolü tarihi
 language: tr
 source_language:
 tags: []
@@ -46,6 +47,12 @@ Kavramlar birbirine nasıl bağlanıyor?
 - [ ] 
 
 ## Eksikler ve yorumum
+
+## Güncellik
+
+| Teknoloji | Yıl | Dayanak | Durum | Bugün ne kullanılmalı |
+|---|---|---|---|---|
+|  |  |  |  |  |
 
 ## Kaynaklar
 

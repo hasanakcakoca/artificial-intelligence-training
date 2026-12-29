@@ -9,6 +9,7 @@ source_id: "7519642342212091904"
 source_url: https://www.linkedin.com/feed/update/urn:li:groupPost:85746-7519642342212091904/
 published_at: 2026-10
 accessed_at: 2026-12-29
+checked_at: 2026-12-29
 language: tr
 source_language: en
 tags: [dotnet, csharp, python, ml, roadmap]
@@ -95,6 +96,17 @@ print(df.groupby("kategori")["iade"].mean().round(2))
 
 1. Alıştırmaya her kategorideki sipariş sayısını ekle.
 2. Kendi hedefin hangi seviye? İlerideki iki haftada neyi yapacaksın?
+
+## Güncellik
+
+Kontrol tarihi: 2026-12-29. Dayanak: **M** makale (arXiv), **D** GitHub deposunun açılış tarihi (ilk sürüm yılı olmayabilir), **R** resmi sayfa, **W** Wikipedia, **T** çalıştırılan test, **K** görseldeki kodun okunması, **G** genel bilgi, bu turda kontrol edilmedi.
+
+| Teknoloji veya iddia | Yıl | Dayanak | Durum | Not |
+|---|---|---|---|---|
+| .NET 10 (LTS) | 2025 | R | ✅ güncel | Desteği Kasım 2028'e kadar. En yeni sürüm .NET 11 (Kasım 2026, STS) |
+| Microsoft Agent Framework | 2025 | D | ✅ güncel |  |
+
+**Bugün için best practice:** .NET tarafında ajan için Agent Framework veya `Microsoft.Extensions.AI`.
 
 ## Kaynaklar
 
