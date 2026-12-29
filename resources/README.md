@@ -8,11 +8,11 @@ Başkalarının paylaştığı içeriklerin Türkçe, eğitim amaçlı özetleri
 | 2026-12 | [Modern AI Ekosistemi - Araçlar](posts/2026-12-modern-ai-ecosystem-tools/README.md) | draft |
 | 2026-12 | [RAG, CAG ve KAG](posts/2026-12-rag-vs-cag-vs-kag/README.md) | draft |
 | 2026-11 | [Agentic AI'ı Anlamak](posts/2026-11-understand-agentic-ai/README.md) | draft |
-| 2026-11 | [MCP ve API Farkı](posts/2026-11-mcp-vs-api/README.md) | draft |
+| 2026-11 | [MCP ve API Farkı](posts/2026-11-mcp-vs-api/README.md) | verified |
 | 2026-11 | [Sıfırdan AI Ajanı Kurmak](posts/2026-11-build-ai-agents-from-scratch/README.md) | draft |
 | 2026-11 | [SIEM, SOAR ve XDR](posts/2026-11-siem-vs-soar-vs-xdr/README.md) | draft |
-| 2026-10 | [AI Ajanı ve İş Akışı](posts/2026-10-ai-agent-vs-workflow/README.md) | draft |
-| 2026-10 | [Docker ve Kubernetes](posts/2026-10-docker-vs-kubernetes/README.md) | draft |
+| 2026-10 | [AI Ajanı ve İş Akışı](posts/2026-10-ai-agent-vs-workflow/README.md) | verified |
+| 2026-10 | [Docker ve Kubernetes](posts/2026-10-docker-vs-kubernetes/README.md) | verified |
 | 2026-10 | [Üretime Hazır AI Ajanları Yol Haritası](posts/2026-10-production-ready-ai-agents-dotnet/README.md) | draft |
 | 2026-10 | [.NET Geliştiricisinden AI Mühendisine](posts/2026-10-dotnet-developer-to-ai-engineer/README.md) | draft |
 | 2026-10 | [AI İçin Ne Kadar Python?](posts/2026-10-how-much-python-for-dotnet-developers/README.md) | draft |

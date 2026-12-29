@@ -12,7 +12,7 @@ accessed_at: 2026-12-29
 language: tr
 source_language: en
 tags: [agent, workflow, orchestration, automation]
-status: draft
+status: verified
 ---
 
 # AI Ajanı ve AI İş Akışı
@@ -126,7 +126,7 @@ Kesin kurallar akışta, belirsiz kısım ajanda kalsın: akış kimliği doğru
 
 ## Kaynaklar
 
-Akış kalıplarının adları Anthropic yazısındaki sınıflandırmadır; diğer açıklamalar genel bilgiye dayanır (`status: draft`).
+**Doğrulama (2026-12-29):** İş akışı ve ajan tanımları, beş akış kalıbının adları, durma koşulu ve maliyet-gecikme dengesi resmi kaynaklarla karşılaştırıldı. Örnekler ve best practice maddeleri editoryaldir. LinkedIn sayfası açılmadı.
 
 - [Orijinal paylaşım](https://www.linkedin.com/posts/ai-agents-and-ai-workflows-are-not-the-same-share-7521191854588211202-Nyt8/)
 - [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)

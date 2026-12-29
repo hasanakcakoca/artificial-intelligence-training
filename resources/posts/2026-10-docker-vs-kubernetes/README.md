@@ -12,7 +12,7 @@ accessed_at: 2026-12-29
 language: tr
 source_language: en
 tags: [devops, docker, kubernetes, container]
-status: draft
+status: verified
 ---
 
 # Docker ve Kubernetes
@@ -158,7 +158,10 @@ Bu komutlar çalışan bir küme ister (örneğin Docker Desktop'taki Kubernetes
 
 ## Kaynaklar
 
-Açıklamalar genel bilgiye dayanır, resmi belgelerle karşılaştırılmadı (`status: draft`).
+**Doğrulama (2026-12-29):** Daemon, imaj, registry, volume, control plane ve node bileşenleri, Pod, Service ve containerd desteği resmi kaynaklarla karşılaştırıldı. Seçim önerileri ve best practice maddeleri editoryaldir. Manifest bir kümede denenmedi. LinkedIn sayfası açılmadı.
 
 - [Orijinal paylaşım](https://www.linkedin.com/posts/firdevs-balaban_docker-kubernetes-devsecops-share-7520779049930010624-NCMg/)
 - [Docker belgeleri](https://docs.docker.com/get-started/), [Kubernetes kavramları](https://kubernetes.io/docs/concepts/)
+- [Kubernetes bileşenleri](https://kubernetes.io/docs/concepts/overview/components/)
+- [Docker Engine](https://docs.docker.com/engine/)
+- [Volumes](https://docs.docker.com/engine/storage/volumes/)

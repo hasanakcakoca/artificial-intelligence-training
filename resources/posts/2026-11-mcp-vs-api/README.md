@@ -12,7 +12,7 @@ accessed_at: 2026-12-29
 language: tr
 source_language: en
 tags: [mcp, api, agent, tools, security]
-status: draft
+status: verified
 ---
 
 # MCP ve API
@@ -122,8 +122,9 @@ Tek bir uygulaman ve birkaç sabit fonksiyonun varsa, modele doğrudan araç tan
 
 ## Kaynaklar
 
-58 araç rakamı, etiket tanımları ve SDK söz dizimi resmi kaynaklardan 2026-12-29'da kontrol edildi; diğer açıklamalar genel bilgiye dayanır (`status: draft`).
+**Doğrulama (2026-12-29):** `tools/list`, `tools/call`, stdio ve Streamable HTTP, resources ve prompts, etiket tanımları, 58 araç rakamı ve SDK söz dizimi resmi kaynaklarla karşılaştırıldı. Yorumlar, best practice maddeleri ve kurgu örnek editoryaldir. LinkedIn sayfası açılmadı.
 
 - [Orijinal paylaşım](https://www.linkedin.com/posts/you-dont-pick-mcp-or-an-api-you-put-mcp-share-7524852337618653184-3Q5J/)
 - [Advanced tool use (Anthropic)](https://www.anthropic.com/engineering/advanced-tool-use)
 - [MCP](https://modelcontextprotocol.io), [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)
+- [MCP mimarisi](https://modelcontextprotocol.io/docs/learn/architecture)
