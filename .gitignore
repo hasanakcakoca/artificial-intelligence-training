@@ -25,3 +25,7 @@ workspaces/examples/*/model/
 
 # Başkasına ait görseller (yalnızca yerelde kalır)
 resources/**/source.png
+
+# Obsidian: eklentiler (yerel token içerir) ve pencere durumu
+.obsidian/plugins/
+.obsidian/workspace.json
