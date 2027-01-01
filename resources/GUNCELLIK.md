@@ -2,6 +2,8 @@
 
 Kontrol tarihi: 2026-12-29. Kapsam: 20 kayıt. [Dizine dön](README.md)
 
+Sonradan eklenen [Ücretsiz Yapay Zeka Kursları](posts/2026-03-free-ai-courses/README.md) kaydı 2026-12-30 tarihinde ayrıca kontrol edildi ve aşağıdaki sayımlara dahil değil. Bulgular: "hepsi ücretsiz" iddiası ve Meta "kurs" adresi hatalı; Anthropic ve NVIDIA adresleri değişmiş.
+
 ## Neyi kontrol ettim, neyi etmedim
 
 - **Kontrol edilen:** yayın ve açılış yılları, arşiv durumu, sürüm destek tarihleri, ad değişiklikleri, görsellerdeki somut iddiaların bir kısmı.

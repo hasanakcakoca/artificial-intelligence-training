@@ -20,6 +20,7 @@ Başkalarının paylaştığı içeriklerin Türkçe, eğitim amaçlı özetleri
 | 2026-10 | [AI, ML, DL, GenAI, LLM, RAG, Agentic AI Farkı](posts/2026-10-ai-ml-dl-genai-llm-rag-agentic/README.md) | draft |
 | 2026-10 | [EF Core 10: 7 Sorgu Alışkanlığı](posts/2026-10-ef-core-10-queries-to-stop-writing/README.md) | draft |
 | 2026-07 | [SQL LIKE'tan Anlamsal Aramaya](posts/2026-07-sql-like-to-semantic-search/README.md) | draft |
+| 2026-03 | [Ücretsiz Yapay Zeka Kursları](posts/2026-03-free-ai-courses/README.md) | draft |
 | 2026-05 | [Klasik, Graph ve Agentic RAG](posts/2026-05-classic-vs-graph-vs-agentic-rag/README.md) | draft |
 | 2026-06 | [.NET + AI Yol Haritası (9 doküman, 7 örnek)](posts/2026-06-dotnet-ai-roadmap/README.md) | draft |
 | 2026-06 | [Geliştiriciden AI Mimarına](posts/2026-06-developer-to-ai-architect/README.md) | draft |
